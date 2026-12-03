@@ -105,8 +105,7 @@ st.markdown("""
 <div class="yt-header"><div class="yt-logo"><div></div></div>
 <div class="yt-title">Trending <span>· Mexico y Estados Unidos 2020-2024</span></div></div>
 """, unsafe_allow_html=True)
-st.markdown("""<div class="yt-pregunta"><b>Pregunta:</b> ¿Que tipos de videos en tendencia logran mas
-interaccion (likes y comentarios por vista) y como cambia eso segun el pais, la categoria y el tiempo?<br>
+st.markdown("""<div class="yt-pregunta"><b>Pregunta:</b> Hola <br>
 <small>Dirigido a creadores de contenido y equipos de marketing digital.</small></div>""", unsafe_allow_html=True)
 
 # ── 4. Filtros globales (panel lateral) ──────────────────────
